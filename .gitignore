@@ -46,3 +46,11 @@ server/.dev.vars
 coverage/
 google-services.json
 app/dist/
+
+# security audit
+.env
+*.keystore
+*.pem
+*.p12
+*.sqlite
+*.db
