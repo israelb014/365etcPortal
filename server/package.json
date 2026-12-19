@@ -9,7 +9,7 @@
     "deploy": "wrangler d1 migrations apply renewals --remote && wrangler deploy"
   },
   "dependencies": {
-    "@renewals/shared": "1.0.0",
+    "@renewals/shared": "1.0.1",
     "hono": "4.13.27",
     "jose": "6.2.12"
   },
